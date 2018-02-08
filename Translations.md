@@ -1,3 +1,5 @@
+Translations table must look like this
+
 ```
 Schema::create('sc_plan_translations', function (Blueprint $table) {
     $table->increments('count');
